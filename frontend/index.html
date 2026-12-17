@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aero 新品展示平台 | Hardware Catalog</title>
+  <link rel="stylesheet" href="/css/aero-showcase.css" />
+</head>
+<body class="aero-page">
+  <header class="aero-header">
+    <div class="aero-header-inner">
+      <div class="aero-brand">
+        <h1 class="aero-brand-mark">
+          <span class="aero-brand-dot" aria-hidden="true"></span>
+          AERO
+        </h1>
+        <span class="aero-brand-sub">Hardware Showcase // 2026</span>
+      </div>
+
+      <nav class="aero-nav" aria-label="主要導覽">
+        <a href="/index.html" class="active">產品展示</a>
+        <a href="/inquiry.html">客戶詢價</a>
+        <a href="/admin.html">後台管理</a>
+      </nav>
+
+      <div id="user-panel" class="user-panel"></div>
+    </div>
+  </header>
+
+  <main class="aero-main">
+    <section class="aero-hero">
+      <div>
+        <div class="aero-hero-kicker">Precision Peripheral &amp; Computing Lineup</div>
+        <h2 class="aero-hero-title">Aero 新品規格與展示目錄</h2>
+      </div>
+      <p class="aero-hero-desc">
+        瀏覽 Aero 全系列硬體設備，依分類或關鍵字即時篩選規格，並將目標品項加入詢價暫存清單。
+      </p>
+    </section>
+
+    <section class="aero-filter-bar" aria-label="產品篩選">
+      <div class="aero-filter-controls">
+        <label class="aero-field">
+          <span class="aero-field-label">Category</span>
+          <select id="category-select">
+            <option value="全部">全部</option>
+            <option value="輸入裝置">輸入裝置</option>
+            <option value="簡報配件">簡報配件</option>
+            <option value="儲存裝置">儲存裝置</option>
+            <option value="音訊裝置">音訊裝置</option>
+            <option value="電腦主機">電腦主機</option>
+          </select>
+        </label>
+
+        <label class="aero-field">
+          <span class="aero-field-label">Keyword</span>
+          <input type="text" id="keyword-input" placeholder="輸入產品名稱或規格..." />
+        </label>
+      </div>
+
+      <button type="button" id="btn-search" class="aero-btn-filter">篩選產品</button>
+    </section>
+
+    <div class="aero-workspace">
+      <section aria-label="產品列表">
+        <div id="product-grid" class="aero-product-grid">載入中...</div>
+      </section>
+
+      <aside class="aero-draft-panel" aria-label="詢價暫存清單">
+        <div class="aero-draft-header">
+          <h2>詢價暫存清單</h2>
+          <span class="aero-draft-tag">Draft</span>
+        </div>
+        <ul id="draft-list" class="aero-draft-list">
+          <li class="muted">尚未加入任何產品</li>
+        </ul>
+        <a href="/inquiry.html" class="aero-draft-cta">前往客戶詢價頁 →</a>
+      </aside>
+    </div>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>
